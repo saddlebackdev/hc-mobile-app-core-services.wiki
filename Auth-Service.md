@@ -1,5 +1,3 @@
-# Auth Service
-
 Auth Service Provides different methods and functions required for login and logout using an identity server. It uses `react-native-app-auth` as a library dependency.
 
 To used this service user should install `react-native-app-auth` library.
