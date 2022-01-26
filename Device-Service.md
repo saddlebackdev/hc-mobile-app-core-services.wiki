@@ -5,7 +5,7 @@ Dependency
 
 **Usage**
 
-`import { DeviceService } from ‘react-native-device-info’;`
+`import { DeviceService } from ‘hc-mobile-app-core-services ’;`
 
 `DeviceService.isIos ? ‘do something for ios’ : ‘do something for android’`
 
