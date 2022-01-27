@@ -1,5 +1,8 @@
 Storage Service is used for storing data on the local storage of mobile phones. Currently, it supports Async Storage only.
 
+## Dependency 
+`yarn add @react-native-async-storage/async-storage`
+
 ## Methods
 * **setItem** - The `setItem(key: string, value: string, type: string)` method of the Storage interface, when passed a key name and value, will add that key to the given Storage object, or update that key’s value if it already exists. The type is the type of storage user want to use currently its default value is **‘asyncStorage’**
 
