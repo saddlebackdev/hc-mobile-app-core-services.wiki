@@ -7,7 +7,7 @@ Storage Service is used for storing data on the local storage of mobile phones. 
 
 * **removeItem** - The `removeItem(key: string, type: string)` method of the Storage interface, when passed a key name, will remove that key from the given Storage object if it exists. The type is the type of storage user want to use currently its default value is **‘asyncStorage’**
 
-Usage
+## Usage
 ```
 import { StorageService } from ‘./hc-mobile-app-core-services’;
 
