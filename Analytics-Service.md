@@ -5,7 +5,7 @@ It is a wrapper for the analytics library used for react-native. Currently, it s
 
 `yarn add @microsoft/applicationinsights-web`
 
-#Methods
+## Methods
 * **setAndLoadAppInsights**
 * **getRouteName**
 * **setCommonTrackingPropertiesValue**
