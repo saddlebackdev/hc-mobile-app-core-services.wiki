@@ -5,13 +5,14 @@ Dependency
 
 **Usage**
 
-`import { DeviceService } from ‘hc-mobile-app-core-services ’;`
+```import { DeviceService } from ‘hc-mobile-app-core-services ’;
 
-`DeviceService.isIos ? ‘do something for ios’ : ‘do something for android’`
+DeviceService.isIos ? ‘do something for ios’ : ‘do something for android’
 
-`DeviceService.isAndroid ? ‘do something for android’ : ‘do something for ios’`
+DeviceService.isAndroid ? ‘do something for android’ : ‘do something for ios
 
-`DeviceService.deviceId // returns unique id for each device`
+DeviceService.deviceId // returns unique id for each device
+```
 
 
 
