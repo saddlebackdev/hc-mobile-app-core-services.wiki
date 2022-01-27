@@ -3,7 +3,7 @@ DeviceService is used to verify the platform if it’s android or ios.
 ## Dependency
 `yarn add react-native-device-info`
 
-**Usage**
+## **Usage**
 
 ```import { DeviceService } from ‘hc-mobile-app-core-services ’;
 
